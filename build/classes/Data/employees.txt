@@ -1,0 +1,2 @@
+ADM001,admin,admin123,System Admin,admin@system.com,admin
+2,abdallah99,231321213,abdallah,ab@gmail.com,marketing

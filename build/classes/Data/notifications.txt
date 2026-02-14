@@ -1,0 +1,81 @@
+LOW_STOCK,6,Pork,Low stock! Only 24 units left (Threshold: 49),11/12/2025,false
+LOW_STOCK,7,Rice,Low stock! Only 25 units left (Threshold: 36),11/12/2025,false
+NEAR_EXPIRY,39,Turkey,Product expires in 16 days (27/12/2025),11/12/2025,false
+LOW_STOCK,48,Salmon,Low stock! Only 32 units left (Threshold: 70),11/12/2025,false
+LOW_STOCK,53,Mango,Low stock! Only 70 units left (Threshold: 70),11/12/2025,false
+NEAR_EXPIRY,67,Turkey,Product expires in 5 days (16/12/2025),11/12/2025,false
+EXPIRED,83,Butter,Product EXPIRED on 1/12/2025,11/12/2025,false
+NEAR_EXPIRY,86,Crab,Product expires in 24 days (4/1/2026),11/12/2025,false
+NEAR_EXPIRY,94,Lamb,Product expires in 25 days (5/1/2026),11/12/2025,false
+LOW_STOCK,108,Lettuce,Low stock! Only 11 units left (Threshold: 26),11/12/2025,false
+LOW_STOCK,114,Cucumber,Low stock! Only 28 units left (Threshold: 64),11/12/2025,false
+LOW_STOCK,115,Salmon,Low stock! Only 20 units left (Threshold: 54),11/12/2025,false
+LOW_STOCK,116,Lobster,Low stock! Only 13 units left (Threshold: 31),11/12/2025,false
+LOW_STOCK,119,Fish,Low stock! Only 38 units left (Threshold: 46),11/12/2025,false
+EXPIRED,130,Lobster,Product EXPIRED on 8/12/2025,11/12/2025,false
+LOW_STOCK,145,Sugar,Low stock! Only 41 units left (Threshold: 70),11/12/2025,false
+LOW_STOCK,147,Pasta,Low stock! Only 32 units left (Threshold: 58),11/12/2025,false
+NEAR_EXPIRY,147,Pasta,Product expires in 21 days (1/1/2026),11/12/2025,false
+NEAR_EXPIRY,1765434392941,asd,Product expires in 20 days (31/12/2025),11/12/2025,false
+NEAR_EXPIRY,5,Tomato,Product expires in 25 days (05/01/2026),11/12/2025,false
+NEAR_EXPIRY,8,Orange,Product expires in 17 days (28/12/2025),11/12/2025,false
+NEAR_EXPIRY,13,Cucumber,Product expires in 30 days (10/01/2026),11/12/2025,false
+NEAR_EXPIRY,19,Lettuce,Product expires in 16 days (27/12/2025),11/12/2025,false
+NEAR_EXPIRY,20,Salmon,Product expires in 19 days (30/12/2025),11/12/2025,false
+NEAR_EXPIRY,32,Banana,Product expires in 14 days (25/12/2025),11/12/2025,false
+NEAR_EXPIRY,35,Banana,Product expires in 9 days (20/12/2025),11/12/2025,false
+NEAR_EXPIRY,40,Beef,Product expires in 13 days (24/12/2025),11/12/2025,false
+NEAR_EXPIRY,45,Salmon,Product expires in 30 days (10/01/2026),11/12/2025,false
+NEAR_EXPIRY,49,Pork,Product expires in 28 days (08/01/2026),11/12/2025,false
+NEAR_EXPIRY,50,Chicken,Product expires in 14 days (25/12/2025),11/12/2025,false
+NEAR_EXPIRY,1,asd,Product expires in 20 days (31/12/2025),11/12/2025,false
+NEAR_EXPIRY,2,Cheese,Product expires in 30 days (15/01/2026),16/12/2025,false
+NEAR_EXPIRY,38,Carrot,Product expires in 30 days (16/01/2026),17/12/2025,false
+NEAR_EXPIRY,22,Lettuce,Product expires in 30 days (17/01/2026),18/12/2025,false
+EXPIRED,2,Cheese,Product EXPIRED on 15/01/2026,4/2/2026,false
+EXPIRED,3,Cucumber,Product EXPIRED on 20/01/2026,4/2/2026,false
+NEAR_EXPIRY,4,Rice,Product expires in 6 days (10/02/2026),4/2/2026,false
+EXPIRED,5,Tomato,Product EXPIRED on 05/01/2026,4/2/2026,false
+EXPIRED,6,Pork,Product EXPIRED on 19/01/2026,4/2/2026,false
+NEAR_EXPIRY,7,Rice,Product expires in 8 days (12/02/2026),4/2/2026,false
+EXPIRED,8,Orange,Product EXPIRED on 28/12/2025,4/2/2026,false
+EXPIRED,9,Flour,Product EXPIRED on 18/01/2026,4/2/2026,false
+NEAR_EXPIRY,11,Potato,Product expires in 3 days (07/02/2026),4/2/2026,false
+NEAR_EXPIRY,12,Sayed,Product expires in 10 days (14/02/2026),4/2/2026,false
+EXPIRED,13,Cucumber,Product EXPIRED on 10/01/2026,4/2/2026,false
+EXPIRED,14,Lamb,Product EXPIRED on 29/01/2026,4/2/2026,false
+NEAR_EXPIRY,15,Sugar,Product expires in 7 days (11/02/2026),4/2/2026,false
+NEAR_EXPIRY,16,Chicken,Product expires in 5 days (09/02/2026),4/2/2026,false
+EXPIRED,17,Yogurt,Product EXPIRED on 22/01/2026,4/2/2026,false
+EXPIRED,18,Sugar,Product EXPIRED on 18/01/2026,4/2/2026,false
+EXPIRED,19,Lettuce,Product EXPIRED on 27/12/2025,4/2/2026,false
+EXPIRED,20,Salmon,Product EXPIRED on 30/12/2025,4/2/2026,false
+EXPIRED,21,Orange,Product EXPIRED on 18/01/2026,4/2/2026,false
+EXPIRED,22,Lettuce,Product EXPIRED on 17/01/2026,4/2/2026,false
+NEAR_EXPIRY,23,Sugar,Product expires in 1 days (05/02/2026),4/2/2026,false
+EXPIRED,24,Potato,Product EXPIRED on 31/01/2026,4/2/2026,false
+NEAR_EXPIRY,25,Crab,Product expires in 6 days (10/02/2026),4/2/2026,false
+NEAR_EXPIRY,26,Grapes,Product expires in 10 days (14/02/2026),4/2/2026,false
+EXPIRED,27,Cucumber,Product EXPIRED on 22/01/2026,4/2/2026,false
+EXPIRED,28,Turkey,Product EXPIRED on 02/02/2026,4/2/2026,false
+EXPIRED,29,Fish,Product EXPIRED on 29/01/2026,4/2/2026,false
+NEAR_EXPIRY,30,Butter,Product expires in 11 days (15/02/2026),4/2/2026,false
+NEAR_EXPIRY,31,Salmon,Product expires in 3 days (07/02/2026),4/2/2026,false
+EXPIRED,32,Banana,Product EXPIRED on 25/12/2025,4/2/2026,false
+EXPIRED,33,Butter,Product EXPIRED on 18/01/2026,4/2/2026,false
+EXPIRED,34,Lobster,Product EXPIRED on 28/01/2026,4/2/2026,false
+EXPIRED,35,Banana,Product EXPIRED on 20/12/2025,4/2/2026,false
+NEAR_EXPIRY,36,Lobster,Product expires in 0 days (04/02/2026),4/2/2026,false
+EXPIRED,37,Yogurt,Product EXPIRED on 29/01/2026,4/2/2026,false
+EXPIRED,38,Carrot,Product EXPIRED on 16/01/2026,4/2/2026,false
+EXPIRED,39,Turkey,Product EXPIRED on 27/12/2025,4/2/2026,false
+EXPIRED,40,Beef,Product EXPIRED on 24/12/2025,4/2/2026,false
+EXPIRED,41,Cheese,Product EXPIRED on 25/01/2026,4/2/2026,false
+EXPIRED,42,Lamb,Product EXPIRED on 26/01/2026,4/2/2026,false
+EXPIRED,43,Cheese,Product EXPIRED on 19/01/2026,4/2/2026,false
+NEAR_EXPIRY,44,Cheese,Product expires in 6 days (10/02/2026),4/2/2026,false
+NEAR_EXPIRY,46,Yogurt,Product expires in 3 days (07/02/2026),4/2/2026,false
+EXPIRED,47,Flour,Product EXPIRED on 18/01/2026,4/2/2026,false
+NEAR_EXPIRY,48,Salmon,Product expires in 1 days (05/02/2026),4/2/2026,false
+EXPIRED,50,Chicken,Product EXPIRED on 25/12/2025,4/2/2026,false
+EXPIRED,1,asd,Product EXPIRED on 31/12/2025,4/2/2026,false

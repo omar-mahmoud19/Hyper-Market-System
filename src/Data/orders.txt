@@ -1,0 +1,20 @@
+1,Milk,15.0,50
+2,Bread,5.0,100
+3,Eggs,2.0,200
+4,Cheese,25.0,30
+5,Butter,20.0,40
+6,Orange Juice,18.0,60
+7,Apple,3.0,150
+8,Banana,2.5,180
+9,Tomato,4.0,120
+10,Potato,1.5,300
+11,Chicken,65.0,25
+12,Rice,22.0,80
+13,Pasta,12.0,120
+14,Yogurt,6.0,90
+15,Olive Oil,120.0,20
+16,Sugar,18.0,100
+17,Tea Pack,35.0,70
+18,Coffee,55.0,40
+19,Water Bottle,6.0,200
+20,Onion,5.0,140

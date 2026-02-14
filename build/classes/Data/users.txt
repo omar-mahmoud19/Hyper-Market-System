@@ -1,0 +1,7 @@
+1|Admin User|admin|admin123|ADMIN|0123456789|admin@market.com
+2|Abdallah Wael|abdallah99|abdallah123|ADMIN|01022283412|abdallah@123.com
+3|Omar Shaltout|shaltout99|shaltout123|SELLER|01063757450|shaltout@123.com
+4|Omar Mahmoud|omar99|omar123|INVENTORY|01155579144|omar@123.com
+5|Obada Elghool|obada99|obada123|MARKETING|01553589774|obada@123.com
+6|Abdo Ragab|abdo99|abdo123|MARKETING|01128766466|abdo@123.com
+7|Ahmed Reda|ahmed99|ahmed123|SELLER|01146582912|ahmed@123.com

@@ -1,0 +1,14 @@
+=== hgdskjd ===
+ID: P001, Name: Laptop, Qty: 10, Price: 1200.0
+ID: P002, Name: Mouse, Qty: 50, Price: 25.0
+ID: P003, Name: Keyboard, Qty: 30, Price: 45.0
+ID: P004, Name: Monitor, Qty: 15, Price: 300.0
+ID: P005, Name: Headphones, Qty: 20, Price: 80.0
+
+=== 22 ===
+ID: P001, Name: Laptop, Qty: 10, Price: 1200.0
+ID: P002, Name: Mouse, Qty: 50, Price: 25.0
+ID: P003, Name: Keyboard, Qty: 30, Price: 45.0
+ID: P004, Name: Monitor, Qty: 15, Price: 300.0
+ID: P005, Name: Headphones, Qty: 20, Price: 80.0
+

@@ -1,0 +1,11 @@
+RET001,17,Yogurt,22,Sales Return,16/12/2025,System,PENDING
+RET002,1,asd,22,Sales Return,17/12/2025,System,PENDING
+RET003,51,adsa,12,Sales Return,17/12/2025,System,PENDING
+RET004,47,Flour,22,Sales Return,17/12/2025,System,PENDING
+RET005,48,Salmon,22,Sales Return,17/12/2025,System,PENDING
+RET006,15,Sugar,222,Sales Return,17/12/2025,System,PENDING
+RET007,19,Lettuce,11,Sales Return,17/12/2025,System,PENDING
+RET008,26,Grapes,26,Sales Return,17/12/2025,System,PENDING
+RET009,17,Yogurt,22,Sales Return,18/12/2025,System,PENDING
+RET010,13,Cucumber,22,Sales Return,18/12/2025,System,PENDING
+RET011,11,Potato,1,Sales Return,18/12/2025,System,PENDING
